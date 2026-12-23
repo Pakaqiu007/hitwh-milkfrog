@@ -1,7 +1,7 @@
 import gzip, re, hashlib, base64, json, struct
 from pathlib import Path
 src=Path('HITWH-MilkFrog.html').read_bytes()
-assert hashlib.sha256(src).hexdigest()=='3bf994f423f1944cb6bfa40f3a3358b13933cb3c584c974c9eccb795e805c07d'
+assert hashlib.sha256(src).hexdigest()=='4cdcf9fe25d37e54b5bafb976063cff2b36d2d8aae0894e265f1bdc4aca9a284'
 out=Path('site')
 out.mkdir(exist_ok=True)
 manifest=[]
