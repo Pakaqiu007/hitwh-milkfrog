@@ -2,9 +2,13 @@
 
 哈尔滨工业大学（威海）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-## 🎮 [打开网页直接玩](https://pakaqiu007.github.io/hitwh-milkfrog/)
+## 🎮 [点击直接在线玩](https://pakaqiu007.github.io/hitwh-milkfrog/)
 
-电脑和手机使用同一网址。首次打开会按设备加载游戏资源，流畅模式约 111 MiB，高清模式约 231 MiB。建议使用 Wi-Fi。部分网络访问 GitHub Pages 较慢，加载失败时可重试。
+**在线地址**　<https://pakaqiu007.github.io/hitwh-milkfrog/>
+
+用电脑或手机浏览器打开链接，等校园加载完成就能玩，无需手动下载 HTML 文件。
+
+首次打开会按设备加载游戏资源，流畅模式约 111 MiB，高清模式约 231 MiB。建议使用 Wi-Fi。部分网络访问 GitHub Pages 较慢，加载失败时可重试。
 
 ## 离线下载
 
