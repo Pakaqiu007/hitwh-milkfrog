@@ -4,11 +4,12 @@
 
 ## 🎮 [点击直接在线玩](https://pakaqiu007.github.io/hitwh-milkfrog/)
 
-**在线地址**　<https://pakaqiu007.github.io/hitwh-milkfrog/>
+**默认轻量版**　<https://pakaqiu007.github.io/hitwh-milkfrog/>
 
-用电脑或手机浏览器打开链接，等校园加载完成就能玩，无需手动下载 HTML 文件。
+手机和电脑首次加载约 100 MiB。电脑保留键鼠操作和精细渲染，使用简化的建筑细节和贴图。打开链接等校园加载完成即可游玩。
 
-首次打开会按设备加载游戏资源，流畅模式约 111 MiB，高清模式约 231 MiB。建议使用 Wi-Fi。部分网络访问 GitHub Pages 较慢，加载失败时可重试。
+- [电脑完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd) · 约 191 MiB，也可以在电脑加载页切换。
+- [Cloudflare 备用入口](https://hitwh-milkfrog.pages.dev/) · 独立部署，资源大小可能不同。
 
 ## 离线下载
 
