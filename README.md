@@ -16,11 +16,11 @@
 
 ## 本地游玩与下载
 
-### 最新深度优化版（v1.7.0）
+### 最新深度优化版（v1.7.1）
 
-- 👉 **[完整优化版源码包 MilkFrog-Full-Optimized.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-Optimized.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[完整优化版源码包 MilkFrog-Full-Controls.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-Controls.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
 - 👉 **[网站部署包 web.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-Optimized.zip（约 354 KiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-Optimized.zip)**：便于阅读和二次开发。
+- 👉 **[轻量代码包 MilkFrog-Code-Controls.zip（约 359 KiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-Controls.zip)**：便于阅读和二次开发。
 
 ### 单文件离线版（v1.6.0）
 
@@ -54,6 +54,10 @@
 
 ## 📝 更新日志
 
+- **v1.7.1（触控、建造与第一人称武器升级版）**
+  - **蜘蛛侠触控升级**：蛛丝键移至右侧操作区上方，轻点飞拉、长按摆荡、松手释放，持枪或骑行时自动收起。
+  - **史蒂夫精准吸材与开凿**：右侧光环键独立于互动提示；吸材 / `Q` 从准星命中表面按 UV 梯度精准取样约 1.5 米宽贴图，再次吸材不改变旧方块，支持拾取已放置方块种类；户外可破坏建筑支持按 1.5 米立方体开凿（带内壁与底面，按 `U` 重建）。
+  - **第一人称武器升级**：泡沫枪和火箭筒采用本地程序化模型，新增第一人称握持、瞄具、动态准星与后坐回弹；史蒂夫数字键选物品，手机用顶部工具按钮切枪。
 - **v1.7.0（深度性能优化 & 地图指路升级版）**
   - **加载优化**：15 个高清家族角色改为按需加载（靠近时自动下载，未就绪先显示简化模型），失败分片支持单独重试；轻量启动分片降至 91.96 MiB，高清降至 182.86 MiB，解压后内层页面从 60.00 MiB 降至 17.45 MiB，启动耗时中位数从 4268 ms 降至 3346 ms。
   - **渲染优化**：减少远处植被细节，优化地形碰撞查询与 NPC 更新，每帧绘制调用中位数从 934 降至 835。
