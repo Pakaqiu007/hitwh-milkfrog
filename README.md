@@ -12,15 +12,15 @@
 | Cloudflare 直连 | <https://hitwh-milkfrog.pages.dev/> |
 | GitHub Pages | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 
-默认加载轻量资源，首次约 92 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 183 MiB）。
+默认加载轻量资源，首次约 91 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 182 MiB）。
 
 ## 本地游玩与下载
 
-### 最新校园生活版（v1.8.0）
+### 最新精修版（v1.9.0）
 
-- 👉 **[完整源码包 MilkFrog-Full-CampusLife.zip（约 235 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-CampusLife.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip（约 235 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-CampusLife.zip（约 10.2 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-CampusLife.zip)**：便于阅读和二次开发。
+- 👉 **[完整源码包 MilkFrog-Full-v1.9.0.zip（约 245 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v1.9.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip（约 236 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
+- 👉 **[轻量代码包 MilkFrog-Code-v1.9.0.zip（约 0.65 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v1.9.0.zip)**：便于阅读和二次开发。
 
 ### 单文件离线版（v1.6.0）
 
@@ -54,6 +54,11 @@
 
 ## 📝 更新日志
 
+- **v1.9.0（校园外卖、海岸重做与操控精修版）**
+  - **校园外卖配送 & 3D 试衣间**：新增外卖接单、北门/校园取餐柜取餐、18 栋公寓楼外卖架送达与连单奖励，搭配 3D 旋转试衣间与联机同步穿搭。
+  - **原版奶蛙回归 & 史蒂夫深挖方块修复**：恢复原版奶蛙模型形态；修复史蒂夫向下连续挖矿与回填支撑逻辑。
+  - **金海滩海洋模块重做**：校准真实海平面（`-5.28m`），木码头与斜坡完全接地不再悬空；摩托艇与冲浪板实体停靠码头水边，靠近按 **`F`** 上下艇；下海真正浸水游泳，游回沙滩自动上岸；修复水上双倍转向与岸边瞬移，端正摩托艇坐姿并优化浪花尾迹。
+  - **赤潮 GT 四轮动画 & 镜头/UI 精修**：跑车 4 轮独立随速滚动与前轮转向；大地图支持滚轮缩放、左键拖拽与左键标点，小地图圆形裁剪与方向指示；桌面端 HUD 零遮挡重排；抢劫改为无冲突按键 **`~`** + 悬浮按钮；修复多角色第一人称 `F5` 穿模并优化小浣熊第三人称飞行居中追踪。
 - **v1.8.0（校园生活、海岸车库与航天计划版）**
   - **校园生活系统（按 `I` / 顶部「生活」）**：18 栋公寓三维样板房入住、睡觉、换配色与宿舍电脑四位数记忆小游戏；食堂与超市选购/结账/背包食用/逃单通缉/抢劫冷却；校园猫猫室外跟随、抚摸与家家悦猫粮喂食。
   - **海岸车库与海上项目**：南门提跑车（按需加载）、摩托艇、冲浪、海上穿金环收集、跨海飞车跳台，以及飘雪天气下的冰面漂移赛（六道门）。
