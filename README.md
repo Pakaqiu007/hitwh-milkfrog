@@ -16,11 +16,11 @@
 
 ## 本地游玩与下载
 
-### 最新深度优化版（v1.7.1）
+### 最新校园生活版（v1.8.0）
 
-- 👉 **[完整优化版源码包 MilkFrog-Full-Controls.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-Controls.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-Controls.zip（约 359 KiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-Controls.zip)**：便于阅读和二次开发。
+- 👉 **[完整源码包 MilkFrog-Full-CampusLife.zip（约 235 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-CampusLife.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip（约 235 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
+- 👉 **[轻量代码包 MilkFrog-Code-CampusLife.zip（约 10.2 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-CampusLife.zip)**：便于阅读和二次开发。
 
 ### 单文件离线版（v1.6.0）
 
@@ -54,6 +54,11 @@
 
 ## 📝 更新日志
 
+- **v1.8.0（校园生活、海岸车库与航天计划版）**
+  - **校园生活系统（按 `I` / 顶部「生活」）**：18 栋公寓三维样板房入住、睡觉、换配色与宿舍电脑四位数记忆小游戏；食堂与超市选购/结账/背包食用/逃单通缉/抢劫冷却；校园猫猫室外跟随、抚摸与家家悦猫粮喂食。
+  - **海岸车库与海上项目**：南门提跑车（按需加载）、摩托艇、冲浪、海上穿金环收集、跨海飞车跳台，以及飘雪天气下的冰面漂移赛（六道门）。
+  - **双校区航天计划**：收集威海南门/本部主楼/电机楼 3 枚电池（或联机双人 15 秒内「双人准备」免电池）点火发射火箭，支持手动/500 米自动开伞并滑翔回威海。
+  - **建筑开凿视觉升级**：户外可破坏表面按 1.5 米立方体保留原贴图并模拟视线深度与边缘阴影，移除穿墙灰砖外壳。
 - **v1.7.1（触控、建造与第一人称武器升级版）**
   - **蜘蛛侠触控升级**：蛛丝键移至右侧操作区上方，轻点飞拉、长按摆荡、松手释放，持枪或骑行时自动收起。
   - **史蒂夫精准吸材与开凿**：右侧光环键独立于互动提示；吸材 / `Q` 从准星命中表面按 UV 梯度精准取样约 1.5 米宽贴图，再次吸材不改变旧方块，支持拾取已放置方块种类；户外可破坏建筑支持按 1.5 米立方体开凿（带内壁与底面，按 `U` 重建）。
@@ -102,5 +107,5 @@
 ## 🙏 鸣谢
 
 - 校园基础场景：[zimingz2004/hitwh-campus-film](https://github.com/zimingz2004/hitwh-campus-film)
-- 奶蛙模型：[Naiwa Hub](https://naiwahub.com/zh/assets/3d-models) · Thanos：[mykola (CC BY 4.0)](https://sketchfab.com/models/795a34d90e784bfc85126ae5946f145d)
+- 奶蛙模型：[Naiwa Hub](https://naiwahub.com/zh/assets/3d-models) · Thanos：[mykola (CC BY 4.0)](https://sketchfab.com/models/795a34d90e784bfc85126ae5946f145d) · Car Concept：[Eric Chadwick / Khronos glTF-Sample-Assets (CC BY 4.0)](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept)
 - Three.js / OpenStreetMap / Copernicus DEM
