@@ -16,12 +16,12 @@
 
 ## 本地游玩与下载
 
-### 最新精修版（v1.9.0）
+### 最新版（v2.0.0）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v1.9.0.html（约 315 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v1.9.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
-- 👉 **[完整源码包 MilkFrog-Full-v1.9.0.zip（约 245 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v1.9.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[单文件离线版 HITWH-MilkFrog-v2.0.0.html（约 315 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.0.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
+- 👉 **[完整源码包 MilkFrog-Full-v2.0.0.zip（约 257 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.0.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
 - 👉 **[网站部署包 web.zip（约 236 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-v1.9.0.zip（约 0.65 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v1.9.0.zip)**：便于阅读和二次开发。
+- 👉 **[轻量代码包 MilkFrog-Code-v2.0.0.zip（约 0.66 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.0.0.zip)**：便于阅读和二次开发。
 
 ### 历史单文件版（v1.6.0）
 
@@ -53,6 +53,11 @@
 
 ## 📝 更新日志
 
+- **v2.0.0（全校园动态车轮、实体码头、全英雄泳姿与真实混音版）**
+  - **全校园 7 大类载具动态车轮 + 刹车尾灯**：新增 `vehicle-rig.js`，无损拆分校园轿车、SUV、自行车、电动车、方程式赛车、巴哈赛车、巴士的车轮与前叉，上车即实现真实滚动、前轮转向与刹车红灯/光晕。
+  - **实体可踩踏金海滩码头 & 水上自由视角**：木码头铺设 24 块独立木板与防滑斜坡并接入共享地面高度，走上去不再穿模掉海；船体靠近码头带碰撞与一键踏岸下艇；骑摩托艇/冲浪板支持鼠标和触屏自由环视镜头。
+  - **全英雄泳姿 / 水上坐姿 & 抢劫 3D 特效**：新增 `water-pose.js`，修复非奶蛙角色骑艇隐身并为史蒂夫、灭霸、奶格玛、胖小丑、蜘蛛侠、小浣熊补齐划水游泳与骑艇/冲浪动作；抢劫新增 10 枚 3D 金币爆出飞入特效及路人/收银员受惊举手动画；优化宠物猫跟随步态。
+  - **真实海浪 / 马达 / 水花动态混音 & 移动端精修**：升级 `audio.js` 与 `assets/sfx/` 真实采样，按车速/油门/海岸距离实时混音公路引擎、摩托艇马达、海滩潮声与水花声；精修手机横/竖屏小屏布局并在左上角清晰显示 `v2.0.0` 版本号。
 - **v1.9.0（校园外卖、海岸重做与操控精修版）**
   - **校园外卖配送 & 3D 试衣间**：新增外卖接单、北门/校园取餐柜取餐、18 栋公寓楼外卖架送达与连单奖励，搭配 3D 旋转试衣间与联机同步穿搭。
   - **原版奶蛙回归 & 史蒂夫深挖方块修复**：恢复原版奶蛙模型形态；修复史蒂夫向下连续挖矿与回填支撑逻辑。
