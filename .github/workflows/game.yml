@@ -16,10 +16,13 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: gh release download v1.6.0 -p HITWH-MilkFrog.html
+      - run: gh release download v1.7.0 -p web.zip
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: python3 web.py
+      - run: |
+          echo "b0e0d3b1e7c5d359573ef774f5b12c0e5c1ff5516a47e679b8e6bf9992f4f2ad  web.zip" | sha256sum -c -
+          mkdir -p site
+          unzip -q web.zip -d site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

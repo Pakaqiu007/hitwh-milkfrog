@@ -12,13 +12,21 @@
 | Cloudflare 直连 | <https://hitwh-milkfrog.pages.dev/> |
 | GitHub Pages | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 
-默认加载轻量资源，首次约 100 MiB。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 190 MiB）。
+默认加载轻量资源，首次约 92 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 183 MiB）。
 
-## 离线下载
+## 本地游玩与下载
 
-**电脑和手机共用一个 HTML 文件**，约 363 MiB。下载完成后，用新版 Chrome 或 Edge 打开即可离线游玩。电脑默认加载高清模型，手机自动跳过高清专用资源，使用流畅模式和触屏横屏操作。
+### 最新深度优化版（v1.7.0）
 
-👉 **[下载通用版 HITWH-MilkFrog.html（v1.6.0）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog.html)**
+- 👉 **[完整优化版源码包 MilkFrog-Full-Optimized.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-Optimized.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip（约 225 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
+- 👉 **[轻量代码包 MilkFrog-Code-Optimized.zip（约 354 KiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-Optimized.zip)**：便于阅读和二次开发。
+
+### 单文件离线版（v1.6.0）
+
+如果只需要单个 HTML 文件直接双击离线游玩（约 363 MiB，电脑与手机通用，用新版 Chrome/Edge 打开）：
+
+👉 **[下载单文件离线版 HITWH-MilkFrog.html（v1.6.0）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v1.6.0/HITWH-MilkFrog.html)**
 
 ## ✨ 核心玩法
 
@@ -46,6 +54,13 @@
 
 ## 📝 更新日志
 
+- **v1.7.0（深度性能优化 & 地图指路升级版）**
+  - **加载优化**：15 个高清家族角色改为按需加载（靠近时自动下载，未就绪先显示简化模型），失败分片支持单独重试；轻量启动分片降至 91.96 MiB，高清降至 182.86 MiB，解压后内层页面从 60.00 MiB 降至 17.45 MiB，启动耗时中位数从 4268 ms 降至 3346 ms。
+  - **渲染优化**：减少远处植被细节，优化地形碰撞查询与 NPC 更新，每帧绘制调用中位数从 934 降至 835。
+  - **操作手感**：改善镜头撞墙后的回弹表现，优化手机摇杆灵敏度。
+  - **界面优化**：收纳左上角大量按钮至「角色与设置」菜单，扩大游戏视野。
+  - **地图升级**：新增「标记指路」、实时方向箭头与距离显示（靠近目标 6 米内自动清除），修复跨校区快捷键（1–8）及竖屏地图问题。
+  - **本地运行与部署包**：提供 `MilkFrog-Full-Optimized.zip`（双击 `Play.cmd` 本地一键启动）、`web.zip` 与 `MilkFrog-Code-Optimized.zip`。
 - **v1.6.0**
   - **威海 + 哈尔滨本部双校区无缝联通**：从威海南门转身过街即可步行/骑车/飞行进入哈尔滨工业大学本部全校区（143 栋建筑、四大片区）；地图（`M`）升级「威海 / 哈尔滨本部」双标签页并新增 18 个本部传送点，支持主楼大厅/二楼大礼堂、电机楼、机械楼室内通行；彻底修复威海地形与本部拼接时的草地穿模，并清理道路/广场/球场上的错位树木。
   - **三大新英雄 & 全角色第一人称视角（`F5`）**：
