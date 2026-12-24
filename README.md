@@ -18,15 +18,14 @@
 
 ### 最新精修版（v1.9.0）
 
+- 👉 **[单文件离线版 HITWH-MilkFrog-v1.9.0.html（约 315 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v1.9.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
 - 👉 **[完整源码包 MilkFrog-Full-v1.9.0.zip（约 245 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v1.9.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
 - 👉 **[网站部署包 web.zip（约 236 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
 - 👉 **[轻量代码包 MilkFrog-Code-v1.9.0.zip（约 0.65 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v1.9.0.zip)**：便于阅读和二次开发。
 
-### 单文件离线版（v1.6.0）
+### 历史单文件版（v1.6.0）
 
-如果只需要单个 HTML 文件直接双击离线游玩（约 363 MiB，电脑与手机通用，用新版 Chrome/Edge 打开）：
-
-👉 **[下载单文件离线版 HITWH-MilkFrog.html（v1.6.0）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v1.6.0/HITWH-MilkFrog.html)**
+👉 **[下载旧版单文件离线版 HITWH-MilkFrog.html（v1.6.0，约 363 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v1.6.0/HITWH-MilkFrog.html)**
 
 ## ✨ 核心玩法
 
