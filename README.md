@@ -18,10 +18,10 @@
 
 ### 最新版（v2.0.0）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v2.0.0.html（约 315 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.0.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
-- 👉 **[完整源码包 MilkFrog-Full-v2.0.0.zip（约 257 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.0.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip（约 236 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-v2.0.0.zip（约 0.66 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.0.0.zip)**：便于阅读和二次开发。
+- 👉 **[单文件离线版 HITWH-MilkFrog-v2.0.0.html（约 321 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.0.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
+- 👉 **[完整源码包 MilkFrog-Full-v2.0.0.zip（约 244 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.0.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip（约 240 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
+- 👉 **[轻量代码包 MilkFrog-Code-v2.0.0.zip（约 0.9 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.0.0.zip)**：便于阅读和二次开发。
 
 ### 历史单文件版（v1.6.0）
 

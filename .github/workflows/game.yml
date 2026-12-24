@@ -20,7 +20,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          echo "5f9bedec155e3b1d4eac83db36d1f3ec13deaf33b0854c0f002ec79e54156d72  web.zip" | sha256sum -c -
+          echo "ce051d8f0604d30686a6f8cec79faa20cac64cfff402c381e8c48a2b9d8a89f3  web.zip" | sha256sum -c -
           mkdir -p site
           unzip -q web.zip -d site
       - uses: actions/upload-pages-artifact@v3
