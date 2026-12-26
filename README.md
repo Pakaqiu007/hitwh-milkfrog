@@ -1,6 +1,6 @@
 # 🐸 哈威奶蛙物语（HITWH MilkFrog）
 
-哈尔滨工业大学（威海）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
+哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
 ## 🎮 点击直接在线玩
 
@@ -8,11 +8,11 @@
 
 | 在线入口 | 直达网址 |
 | --- | --- |
+| Cloudflare 直连（已更新至 v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
+| GitHub Pages（已更新至 v2.3.0） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
-| Cloudflare 直连 | <https://hitwh-milkfrog.pages.dev/> |
-| GitHub Pages | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 
-默认加载轻量资源，首次约 91 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 182 MiB）。
+默认加载轻量资源，首次约 104 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 195 MiB）。
 
 ## 威海校区独立 3D 模型
 
@@ -22,12 +22,13 @@
 
 ## 本地游玩与下载
 
-### 最新版（v2.2.0）
+### 最新版（v2.3.0 · 三地四校区同世界离线整合版）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v2.2.0.html（约 321 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.2.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
-- 👉 **[完整源码包 MilkFrog-Full-v2.2.0.zip（约 245 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.2.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip（约 240 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-v2.2.0.zip（约 58 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.2.0.zip)**：不含世界分片，完整构建请下载 Full 包。
+- 👉 **[单文件离线版 HITWH-MilkFrog-v2.3.0.html（约 338 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.3.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海 + 本部一校/二校 + 深圳四校区同世界、跑车与全 15 种高清家族角色）。
+- 👉 **[完整源码包 MilkFrog-Full-v2.3.0.zip（约 257 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.3.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip（约 253 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 与 Cloudflare Pages 已同步更新）。
+- 👉 **[轻量代码包 MilkFrog-Code-v2.3.0.zip（约 70 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.3.0.zip)**：不含世界分片，完整构建请下载 Full 包。
+- 📄 场景与资料说明：[跨校区漫游（CAMPUSES.md）](CAMPUSES.md) · [深圳校区（SHENZHEN.md）](SHENZHEN.md)
 
 ### 历史单文件版（v1.6.0）
 
@@ -58,6 +59,13 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+- **v2.3.0（三地四校区同世界离线整合版：威海 + 哈尔滨本部一校/二校 + 深圳）**
+  - **直接提取本地建筑模型整合进同一世界**：将仓库中的建筑几何、顶点色、材质与贴图数据转换为本地资产替换游戏简模，移除之前的在线漫游外链入口，所有建筑与奶蛙、载具处于同一游戏世界，支持完整离线游玩。
+  - **本部一校区**：替换明德楼、格物楼、管理楼、理学楼、致知楼、诚意楼、游泳馆、科技大厦、西苑餐厅、校医院等 10 栋建筑模型，补充主楼门厅、灯具与 2,670 个窗框等细节构件，并补齐空中暖廊外观。
+  - **本部二校区**：导入 55 个建筑及场地节点、106 组实例构件，重新生成碰撞与地面通行区域，地图新增 12 个本部二校传送点。
+  - **深圳校区**：移植原项目 8 个建筑模块（abc、cde、fg、research、lab、dorm、canteen、design），保留实拍重建的 H 主楼与火箭及校园路网，补充周边地形远景与 11 个深圳传送点。
+  - **威海校区与四校区联通**：完整保留威海校区（含 v2.2.0 全部穿模修复与实拍街景）；地图（`M`）升级四校区标签页，可从威海南门向东沿联络道直通深圳大学城入口与本部二校区。
 
 - **v2.2.0（威海地图穿模修复与独立校园模型）**
   - 调整南门、学子路坡度、餐厅入口和街边设施。薄墙和斜角按边缘距离碰撞，程序生成的行道树同步参与检测。
@@ -131,6 +139,8 @@
 
 ## 🙏 鸣谢
 
-- 校园基础场景：[zimingz2004/hitwh-campus-film](https://github.com/zimingz2004/hitwh-campus-film)
+- 威海校园基础场景：[zimingz2004/hitwh-campus-film](https://github.com/zimingz2004/hitwh-campus-film)
+- 本部一校/二校与深圳建筑模型参考与数据：[liwenyu2002/hit-campus-3d](https://github.com/liwenyu2002/hit-campus-3d)（详见 [CAMPUSES.md](CAMPUSES.md) 与 [SHENZHEN.md](SHENZHEN.md)）
+- 深圳主楼与火箭实拍参考：[Hittopu/3dgs-campus-training-assets](https://github.com/Hittopu/3dgs-campus-training-assets)
 - 奶蛙模型：[Naiwa Hub](https://naiwahub.com/zh/assets/3d-models) · Thanos：[mykola (CC BY 4.0)](https://sketchfab.com/models/795a34d90e784bfc85126ae5946f145d) · Car Concept：[Eric Chadwick / Khronos glTF-Sample-Assets (CC BY 4.0)](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept)
-- Three.js / OpenStreetMap / Copernicus DEM
+- Three.js / OpenStreetMap / Copernicus DEM / Sentinel-2 / Mapzen Terrain Tiles (SRTM)
