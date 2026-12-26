@@ -16,11 +16,11 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: gh release download v2.1.0 -p web.zip
+      - run: gh release download v2.2.0 -p web.zip
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          echo "bac9a0781d1fc45a8ba85c8510cb866811ac9dde18b20b90924a58800c81a199  web.zip" | sha256sum -c -
+          echo "a39069e827308613f6184390a630f13280b31911b34c23a2cd42f137da8a2e6f  web.zip" | sha256sum -c -
           mkdir -p site
           unzip -q web.zip -d site
       - uses: actions/upload-pages-artifact@v3

@@ -14,14 +14,20 @@
 
 默认加载轻量资源，首次约 91 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 182 MiB）。
 
+## 威海校区独立 3D 模型
+
+[下载威海校区 GLB 和定位数据（约 298 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.2.0/HITWH-Weihai-v2.2.0.zip) · [导入方法、坐标与署名](MAP.md)
+
+解压后直接导入 HITWH-Weihai.glb，无需安装游戏。模型约 1.01 GiB，包含校园、室内、道路、海岸和 241 张内嵌贴图。survey.json 附带 54 个地点轮廓、道路与碰撞参考数据。静态模型不包含游戏逻辑。
+
 ## 本地游玩与下载
 
-### 最新版（v2.1.0）
+### 最新版（v2.2.0）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v2.1.0.html（约 321 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.1.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
-- 👉 **[完整源码包 MilkFrog-Full-v2.1.0.zip（约 244 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.1.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[单文件离线版 HITWH-MilkFrog-v2.2.0.html（约 321 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.2.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海+本部双校区、跑车与全 15 种高清家族角色）。
+- 👉 **[完整源码包 MilkFrog-Full-v2.2.0.zip（约 245 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.2.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
 - 👉 **[网站部署包 web.zip（约 240 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-v2.1.0.zip（约 40 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.1.0.zip)**：便于阅读和二次开发。
+- 👉 **[轻量代码包 MilkFrog-Code-v2.2.0.zip（约 58 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.2.0.zip)**：不含世界分片，完整构建请下载 Full 包。
 
 ### 历史单文件版（v1.6.0）
 
@@ -52,6 +58,11 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+- **v2.2.0（威海地图穿模修复与独立校园模型）**
+  - 调整南门、学子路坡度、餐厅入口和街边设施。薄墙和斜角按边缘距离碰撞，程序生成的行道树同步参与检测。
+  - 修复桌椅、垃圾亭、公告栏等挡路问题。验证 246 条路线、497 个设施中心点、学子路双向骑行和餐厅三条进场路径。
+  - 发布独立的威海校区 GLB、坐标数据与导出脚本。校验值见同版本 SHA256SUMS.txt。
 
 - **v2.1.0（全校园实拍烟火精修、学子餐厅转正、真实军械与全绑定优化版）**
   - **全校园实拍精修与市井烟火气**：全面对照威海校区实拍图、2025 卫星图与百度街景全景，补齐停车区车辆、宿舍/图书馆/驿站/食堂单车与电单车阵、自助快递柜、学子路双侧花岗岩步道/黄线/斑马线/候车亭/灯杆道旗、蜜雪冰城/瑞幸/菜鸟驿站/大服/大活 wowo 咖啡/综合球类馆/丁香园八角圆顶凉亭/海棠园/宁学楼/图书馆 4F 露台/校史馆梅园/桃苑柳苑/创业园/金海滩全片区生活设施与铸铁圆球庭院灯。
