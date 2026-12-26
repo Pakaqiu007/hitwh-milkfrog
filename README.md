@@ -8,8 +8,8 @@
 
 | 在线入口 | 直达网址 |
 | --- | --- |
-| Cloudflare 直连（已更新至 v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
-| GitHub Pages（已更新至 v2.3.0） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| Cloudflare 直连（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
+| GitHub Pages（已更新至 v2.4.0） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
 
 默认加载轻量资源，首次约 104 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（约 195 MiB）。
@@ -22,12 +22,12 @@
 
 ## 本地游玩与下载
 
-### 最新版（v2.3.0 · 三地四校区同世界离线整合版）
+### 最新版（v2.4.0 · 三校区实景校准、建模精修与全功能对齐威海版）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v2.3.0.html（约 338 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.3.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海 + 本部一校/二校 + 深圳四校区同世界、跑车与全 15 种高清家族角色）。
-- 👉 **[完整源码包 MilkFrog-Full-v2.3.0.zip（约 257 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.3.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip（约 253 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 与 Cloudflare Pages 已同步更新）。
-- 👉 **[轻量代码包 MilkFrog-Code-v2.3.0.zip（约 70 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.3.0.zip)**：不含世界分片，完整构建请下载 Full 包。
+- 👉 **[单文件离线版 HITWH-MilkFrog-v2.4.0.html（约 338 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.4.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海 + 本部一校/二校 + 深圳四校区同世界、跑车与全 15 种高清家族角色）。
+- 👉 **[完整源码包 MilkFrog-Full-v2.4.0.zip（约 257 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.4.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip（约 253 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新至 v2.4.0）。
+- 👉 **[轻量代码包 MilkFrog-Code-v2.4.0.zip（约 53 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.4.0.zip)**：不含世界分片，完整构建请下载 Full 包。
 - 📄 场景与资料说明：[跨校区漫游（CAMPUSES.md）](CAMPUSES.md) · [深圳校区（SHENZHEN.md）](SHENZHEN.md)
 
 ### 历史单文件版（v1.6.0）
@@ -59,6 +59,12 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+- **v2.4.0（三校区实景校准、建模比例精修与全功能对齐威海版）**
+  - **深圳校区比例校正与实景补建**：收窄校内道路至真实校园尺度并改为圆角衔接；参照实景与上游模型补建 **深圳大学城图书馆**（波浪挑檐与倒影水池）、**综合体育馆与西侧看台/照明塔**、**大沙河桥梁与砖红跑道/亲水平台**、**荔园「在树下」与「蓝飘带」花园**、**12.1m 海浪花校训石**、**翻书雕塑**及 **H 主楼 29.5m 学术权杖尖顶**，升级平山二路校门花池与服务亭。
+  - **本部一校区 & 二校区实景精修与围合感升级**：一校区补齐主楼门廊四红灯笼、弧形花带、明德/格物丁香花丛与白涂树干行道树阵、航天馆「卧震苍穹」广场并修复正心楼 2F 朝向与思民楼 2F 杂散穿模；二校区收窄过宽道路、加装红砖铁艺围墙与防风林带、精修主楼前坪花坛与黄河路校门引道，美化深圳↔二校林荫联络道。
+  - **本部与深圳全玩法对齐威海**：接入全校区行人/骑行路网、1,619+ 辆跨校区可驾驶载具与「当前位置提法拉利 458」、按当前校区动态刷单的奶蛙速递（锅包肉/红肠/烧鹅饭/煲仔饭）、跨校区食堂/咖啡吧结账与休息点、11 只三校区校园猫、20 枚徽章、6 条三校区冲刺赛道、14 处打卡点与 202 个新增可入座室内座位。
+  - **地图、通透度与 19 项跨区深度 Bug 修复**：修复蜘蛛侠/火箭/灭霸/史蒂夫/M1 坦克/F-22/暴君 MK2 在深圳和二校区的旧版世界边界钳位；打通深圳与二校区建筑射线、爆炸拆楼、史蒂夫挖块/吸材与 `U` 重建；修复海风白雾泛灰与远景山体裁切、精修四校区 2D 大地图与小地图、修复室内 `G` 键入座优先级与离线版 `genshin-prints.webp` CORS 报错。
 
 - **v2.3.0（三地四校区同世界离线整合版：威海 + 哈尔滨本部一校/二校 + 深圳）**
   - **直接提取本地建筑模型整合进同一世界**：将仓库中的建筑几何、顶点色、材质与贴图数据转换为本地资产替换游戏简模，移除之前的在线漫游外链入口，所有建筑与奶蛙、载具处于同一游戏世界，支持完整离线游玩。
