@@ -2,21 +2,21 @@
 
 哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-**[v2.9.0 · 手机跨区加载与双指操作优化](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.9.0)**　接近哈尔滨本部一校时，游戏会在后台解码贴图、分批生成建筑，并优先准备当前视野。电脑 Chrome 触屏模拟中，按住前进加载一校时测得 25.97 FPS。尚未真机验证。部分建筑仅有外观。
+**[v2.9.1 · 二校区室内、飞行镜头与暖廊通行修复](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.9.1)**　二校图书馆扩展阅览区，修正飞行穿板和书架前的近距镜头。清泽楼东翼新增两层餐区与楼梯。B08 公寓主长翼增加宿舍、走道和折返梯。
 
 步行时按 `V` 召车，按 `F` 上下车。奶蛙按 `Shift+V` 骑奶家人，已骑乘时按 `V` 或 `F` 均可下来。
 
 ## 🎮 点击直接在线玩
 
-**[在 GitHub Pages 游玩 v2.9.0](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
+**[在 GitHub Pages 游玩 v2.9.1](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
 
 | 在线入口 | 直达网址 |
 | --- | --- |
-| GitHub Pages（v2.9.0 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| GitHub Pages（v2.9.1 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 | Cloudflare 旧版（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
 
-默认加载轻量资源，首次加载约 85.68 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（首次加载约 176.58 MiB）。
+默认加载轻量资源，首次加载约 85.73 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（首次加载约 176.64 MiB）。
 
 ## 威海校区独立 3D 模型
 
@@ -26,14 +26,14 @@
 
 ## 本地游玩与下载
 
-### 最新版（v2.9.0 · 手机跨区加载与双指操作优化）
+### 最新版（v2.9.1 · 二校区室内、飞行镜头与暖廊通行修复）
 
-- **[电脑离线版 HITWH-MilkFrog-v2.9.0.html](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.9.0.html)**（约 729.4 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
-- **[Windows 性能客户端 MilkFrog-Performance-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Performance-x64.zip)**（约 664.1 MiB）　解压后双击 MilkFrog.exe，需要 WebView2。
-- **[Windows 标准客户端 MilkFrog-Windows-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Windows-x64.zip)**（约 664.1 MiB）　请保留整个 Data 目录。
-- **[完整源码包 MilkFrog-Full-v2.9.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.9.0.zip)**　包含构建脚本和资源。Windows 安装 Python 3.9+ 后可双击 Play.cmd。
-- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**（约 546.7 MiB）　将包内文件一起解压到静态网站根目录，保留手机分区资源的文件名。
-- **[轻量代码包 MilkFrog-Code-v2.9.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.9.0.zip)**　省略大型模型和二进制分片，完整构建请使用 Full 包。
+- **[电脑离线版 HITWH-MilkFrog-v2.9.1.html](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.9.1.html)**（约 736.8 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
+- **[Windows 性能客户端 MilkFrog-Performance-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Performance-x64.zip)**（约 669.3 MiB）　解压后双击 MilkFrog.exe，需要 WebView2。
+- **[Windows 标准客户端 MilkFrog-Windows-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Windows-x64.zip)**（约 669.3 MiB）　请保留整个 Data 目录。
+- **[完整源码包 MilkFrog-Full-v2.9.1.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.9.1.zip)**　包含构建脚本和资源。Windows 安装 Python 3.9+ 后可双击 Play.cmd。
+- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**（约 552.3 MiB）　将包内文件一起解压到静态网站根目录，保留手机分区资源的文件名。
+- **[轻量代码包 MilkFrog-Code-v2.9.1.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.9.1.zip)**　省略大型模型和二进制分片，完整构建请使用 Full 包。
 - [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/SHA256SUMS.txt) 包含上述六个文件的校验值。
 - 📄 场景与资料说明：[跨校区漫游（CAMPUSES.md）](CAMPUSES.md) · [深圳校区（SHENZHEN.md）](SHENZHEN.md)
 
@@ -66,6 +66,13 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+### v2.9.1 · 二校区室内、飞行镜头与暖廊通行修复
+
+- 二校图书馆扩展阅览区，修正飞行穿板和书架前的近距镜头。清泽楼东翼新增两层餐区与楼梯。B08 公寓主长翼增加宿舍、走道和折返梯。
+- 修复部分暖廊接续、室内寻路与深圳大学城资源加载，保留手机跨区加载优化。升级请整包替换，网页仍显示旧版时请强制刷新。
+- 桌面 Chrome 与触屏模拟通过 B08 的 38 个通行方向和图书馆 52 个方向。暖廊跨支线通过 24/26，正心楼西侧二层与体育馆西侧仍未双向贯通。多数接厅止于入口。
+- 室内布局依据模型和照片推定，部分楼层、侧翼和 B08 转角尚未复原。未在实体手机验证。
 
 - **v2.9.0（手机跨区加载与双指操作优化）**
   - 后台解码贴图、按区加载静态资源，分批准备建筑和着色器。加载途中保持移动和转向，优先上传当前视野的纹理。
