@@ -2,7 +2,7 @@
 
 哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-**v2.7.0** 45 组非威海精装 PBR 室内与 1080p 深度性能优化正式上线：Wave 3/4/5 新增与精修 16 组室内，累计 45 组室内根组、2,813 个可入座座位；跨门/暖廊切景卡顿尖峰归零，威海步行帧率提升 23.8%，启动就绪提速 7.1%；室内程序化纹理烘焙为无损 WebP 分片、由 Web Worker 异步解码并在 85 米外释放显存。部分建筑仅有外观。
+**v2.8.0** 手机流畅模式、转向掉帧与跨校区加载卡顿优化正式上线：手机模拟进入游戏约 15 秒内长帧 41 → 0、开局最慢一帧 523.9 → 9.8 ms，南门转向 160 帧长帧 18 → 0，首次切换校区到达后最慢一帧最高下降约 77%；按区域筛选场景并把首屏与新校区贴图上传分到多帧，离线单文件平均帧率 113.2 → 122.7 FPS。部分建筑仅有外观。
 
 步行时按 `V` 召车，按 `F` 上下车。奶蛙按 `Shift+V` 骑奶家人，已骑乘时按 `V` 或 `F` 均可下来。
 
@@ -13,7 +13,7 @@
 | 在线入口 | 直达网址 |
 | --- | --- |
 | Cloudflare 直连（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
-| GitHub Pages（已更新至 v2.7.0） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| GitHub Pages（已更新至 v2.8.0） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
 
 默认加载轻量资源，首次加载约 85.57 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（首次加载约 176.47 MiB）。
@@ -26,14 +26,14 @@
 
 ## 本地游玩与下载
 
-### 最新版（v2.7.0 · 45 组精装 PBR 室内与 1080p 深度性能优化）
+### 最新版（v2.8.0 · 手机流畅模式、转向掉帧与跨校区加载卡顿优化）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v2.7.0.html（约 703.3 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.7.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海 + 本部一校/二校 + 深圳四校区同世界、45 组非威海精装 PBR 室内、跑车与全 15 种高清家族角色）。
+- 👉 **[单文件离线版 HITWH-MilkFrog-v2.8.0.html（约 703.3 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.8.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海 + 本部一校/二校 + 深圳四校区同世界、45 组非威海精装 PBR 室内、跑车与全 15 种高清家族角色）。
 - 👉 **[Windows 性能客户端 MilkFrog-Performance-x64.zip（约 645.0 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Performance-x64.zip)**：免浏览器、解压双击 `MilkFrog.exe` 直启的 Windows x64 性能优化客户端（通过 `--self-test` 全校区实机自检）。
 - 👉 **[Windows 标准客户端 MilkFrog-Windows-x64.zip（约 645.0 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Windows-x64.zip)**：Windows x64 WebView2 标准桌面客户端。
-- 👉 **[完整源码包 MilkFrog-Full-v2.7.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.7.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新至 v2.7.0）。
-- 👉 **[轻量代码包 MilkFrog-Code-v2.7.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.7.0.zip)**：不含世界分片，完整构建请下载 Full 包。
+- 👉 **[完整源码包 MilkFrog-Full-v2.8.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.8.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
+- 👉 **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新至 v2.8.0）。
+- 👉 **[轻量代码包 MilkFrog-Code-v2.8.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.8.0.zip)**：不含世界分片，完整构建请下载 Full 包。
 - 📄 场景与资料说明：[跨校区漫游（CAMPUSES.md）](CAMPUSES.md) · [深圳校区（SHENZHEN.md）](SHENZHEN.md)
 
 ### 历史单文件版（v1.6.0）
@@ -65,6 +65,12 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+- **v2.8.0（手机流畅模式、转向掉帧与跨校区加载卡顿优化）**
+  - **手机流畅模式与动态分辨率**　手机默认使用流畅模式，摇杆拖动时复用尺寸并在转屏后重新测量；开启动态分辨率时，持续低帧会降低三维画面分辨率和视距（缩放比例最低 70%），帧率稳定后逐步恢复，按钮和文字保持原尺寸。手机模拟（844 × 390、DPR 3、流畅模式）进入游戏后约 15 秒内 >50 ms 长帧 41 → 0，开局最慢一帧 523.9 → 9.8 ms，开局结束 JS 堆占用 2,716 → 1,500 MiB；桌面网页（1280 × 720、DPR 1）长帧 45 → 2，开局最慢一帧 612.8 → 91.4 ms，堆占用 2,909 → 1,328 MiB。
+  - **转向掉帧与绘制量削减**　手机模拟南门转向 160 帧内长帧 18 → 0，每帧平均绘制量 169 → 84 万三角形；桌面网页长帧 30 → 1，绘制量 275 → 160 万三角形。按区域先筛选树木、设施与地表再做可见性检查，减少远处树叶与路人细节并跳过镜头外的交通车辆，保留碰撞、车辆操作和玩家模型；提前准备首屏和新校区材质并把贴图上传分到多帧，修复步行跨区时校车尚未定位就绘制小地图、首次加载深圳部分入口漏列的问题。
+  - **首次切换校区加载**　把加载等待与到达后的卡顿分开记录：手机模拟本部一校主楼等待 0.20 → 6.91 秒、到达后最慢一帧 1,278.5 → 292.1 ms；本部二校 0.24 → 1.86 秒 / 812.2 → 106.1 ms；深圳信息楼与春华路 0.01 → 1.46 秒 / 362.0 → 83.6 ms。旧版在开局自动加载其他区域，新版把等待移到首次访问，网络较慢时等待可能更长；走遍全部校区后手机模拟 JS 堆约 2,831 MiB，低内存手机可能吃紧。
+  - **离线单文件与验收**　离线单文件保留桌面预加载，8 个场景合计 1,440 帧平均帧率 113.2 → 122.7 FPS、长帧 1 → 0；280 个场景切换帧两版各有 3 个长帧。通过触控摇杆、横竖屏、驾驶、跨区、加载失败重试、室内楼梯、地图与两款 Windows 客户端自检；实机芯片、散热与无线传输仍需真机验证。同机 Chrome 159 / RTX 5060 Laptop GPU 测量，计时固定随机种子、天气和模拟步长并关闭动态分辨率，网页版与离线版加载策略不同，不能直接横向比较。
 
 - **v2.7.0（45 组精装 PBR 室内与 1080p 深度性能优化）**
   - **Wave 3（6 个模块）+ Wave 4（5 栋精修）+ Wave 5（8 栋）**　非威海精装 PBR 室内根组由 29 组增至 **45 组**、可入座目标达 **2,813 个**。新增哈工大游泳馆、二校区文体中心与 114 剧场、B08 公寓、建筑设计楼、深圳荔园一食堂、荔园九栋及四人样板间、A16 公寓、致知楼、土木楼、学士楼、土木科研楼、交通学院、清泽楼与深圳 T2 教学楼；精修深圳 A 栋（A103 大厅）、T4、正心楼、二校区主楼与二校区图书馆。51 条门路双向通过、22 条室内路线往返 55,250 步，暖廊 13 段 55,058 步与 7 处桥端进楼均通过，控制台/页面/WebGL 错误与跨区纹理残留均为 0。
