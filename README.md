@@ -2,21 +2,21 @@
 
 哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-**v2.8.0** 手机流畅模式、转向掉帧与跨校区加载卡顿优化正式上线：手机模拟进入游戏约 15 秒内长帧 41 → 0、开局最慢一帧 523.9 → 9.8 ms，南门转向 160 帧长帧 18 → 0，首次切换校区到达后最慢一帧最高下降约 77%；按区域筛选场景并把首屏与新校区贴图上传分到多帧，离线单文件平均帧率 113.2 → 122.7 FPS。部分建筑仅有外观。
+**[v2.9.0 · 手机跨区加载与双指操作优化](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.9.0)**　接近哈尔滨本部一校时，游戏会在后台解码贴图、分批生成建筑，并优先准备当前视野。电脑 Chrome 触屏模拟中，按住前进加载一校时测得 25.97 FPS。尚未真机验证。部分建筑仅有外观。
 
 步行时按 `V` 召车，按 `F` 上下车。奶蛙按 `Shift+V` 骑奶家人，已骑乘时按 `V` 或 `F` 均可下来。
 
 ## 🎮 点击直接在线玩
 
-电脑和手机都能玩，无需手动下载。各地网络速度不同，加载慢时可以换个入口。联机要挂梯子
+**[在 GitHub Pages 游玩 v2.9.0](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
 
 | 在线入口 | 直达网址 |
 | --- | --- |
-| Cloudflare 直连（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
-| GitHub Pages（已更新至 v2.8.0） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| GitHub Pages（v2.9.0 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| Cloudflare 旧版（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
 
-默认加载轻量资源，首次加载约 85.57 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（首次加载约 176.47 MiB）。
+默认加载轻量资源，首次加载约 85.68 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（首次加载约 176.58 MiB）。
 
 ## 威海校区独立 3D 模型
 
@@ -26,14 +26,15 @@
 
 ## 本地游玩与下载
 
-### 最新版（v2.8.0 · 手机流畅模式、转向掉帧与跨校区加载卡顿优化）
+### 最新版（v2.9.0 · 手机跨区加载与双指操作优化）
 
-- 👉 **[单文件离线版 HITWH-MilkFrog-v2.8.0.html（约 703.3 MiB · 推荐）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.8.0.html)**：无需安装 Python、无需解压、无需启动服务器！下载后直接用新版 Chrome / Edge / Safari **双击打开就能离线畅玩**（内置轻量/高清双模式、威海 + 本部一校/二校 + 深圳四校区同世界、45 组非威海精装 PBR 室内、跑车与全 15 种高清家族角色）。
-- 👉 **[Windows 性能客户端 MilkFrog-Performance-x64.zip（约 645.0 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Performance-x64.zip)**：免浏览器、解压双击 `MilkFrog.exe` 直启的 Windows x64 性能优化客户端（通过 `--self-test` 全校区实机自检）。
-- 👉 **[Windows 标准客户端 MilkFrog-Windows-x64.zip（约 645.0 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Windows-x64.zip)**：Windows x64 WebView2 标准桌面客户端。
-- 👉 **[完整源码包 MilkFrog-Full-v2.8.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.8.0.zip)**：Windows 安装 Python 3.9+ 后，解压双击 **`Play.cmd`** 即可自动启动本地服务器并打开浏览器游玩（含完整构建脚本与资源）。
-- 👉 **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**：可直接部署到任意静态网站托管平台（GitHub Pages 已同步更新至 v2.8.0）。
-- 👉 **[轻量代码包 MilkFrog-Code-v2.8.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.8.0.zip)**：不含世界分片，完整构建请下载 Full 包。
+- **[电脑离线版 HITWH-MilkFrog-v2.9.0.html](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.9.0.html)**（约 729.4 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
+- **[Windows 性能客户端 MilkFrog-Performance-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Performance-x64.zip)**（约 664.1 MiB）　解压后双击 MilkFrog.exe，需要 WebView2。
+- **[Windows 标准客户端 MilkFrog-Windows-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Windows-x64.zip)**（约 664.1 MiB）　请保留整个 Data 目录。
+- **[完整源码包 MilkFrog-Full-v2.9.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.9.0.zip)**　包含构建脚本和资源。Windows 安装 Python 3.9+ 后可双击 Play.cmd。
+- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**（约 546.7 MiB）　将包内文件一起解压到静态网站根目录，保留手机分区资源的文件名。
+- **[轻量代码包 MilkFrog-Code-v2.9.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.9.0.zip)**　省略大型模型和二进制分片，完整构建请使用 Full 包。
+- [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/SHA256SUMS.txt) 包含上述六个文件的校验值。
 - 📄 场景与资料说明：[跨校区漫游（CAMPUSES.md）](CAMPUSES.md) · [深圳校区（SHENZHEN.md）](SHENZHEN.md)
 
 ### 历史单文件版（v1.6.0）
@@ -66,6 +67,10 @@
 
 ## 📝 更新日志
 
+- **v2.9.0（手机跨区加载与双指操作优化）**
+  - 后台解码贴图、按区加载静态资源，分批准备建筑和着色器。加载途中保持移动和转向，优先上传当前视野的纹理。
+  - 电脑 Chrome 触屏模拟，844 × 390、DPR 3、启动后 CPU 设为 4 倍减速。相比同批上一轮测试版，按住前进加载一校时从 11.45 提升到 25.97 FPS，请求等待从 11.29 缩短到 9.15 秒，超过 100 毫秒的帧从 58 减到 18 次。帧率统计排除了请求返回后的 1.8 秒。双指边走边转向三次回放的加载中位帧率从 9.82 提高到 24.31 FPS。
+  - 尚未真机验证。科学园首次进入从 4.98 秒增至 6.97 秒，持续拖动仍有延迟，主页面堆采样峰值约 2.1 GiB。实际体验会受设备、网络和散热影响。
 - **v2.8.0（手机流畅模式、转向掉帧与跨校区加载卡顿优化）**
   - **手机流畅模式与动态分辨率**　手机默认使用流畅模式，摇杆拖动时复用尺寸并在转屏后重新测量；开启动态分辨率时，持续低帧会降低三维画面分辨率和视距（缩放比例最低 70%），帧率稳定后逐步恢复，按钮和文字保持原尺寸。手机模拟（844 × 390、DPR 3、流畅模式）进入游戏后约 15 秒内 >50 ms 长帧 41 → 0，开局最慢一帧 523.9 → 9.8 ms，开局结束 JS 堆占用 2,716 → 1,500 MiB；桌面网页（1280 × 720、DPR 1）长帧 45 → 2，开局最慢一帧 612.8 → 91.4 ms，堆占用 2,909 → 1,328 MiB。
   - **转向掉帧与绘制量削减**　手机模拟南门转向 160 帧内长帧 18 → 0，每帧平均绘制量 169 → 84 万三角形；桌面网页长帧 30 → 1，绘制量 275 → 160 万三角形。按区域先筛选树木、设施与地表再做可见性检查，减少远处树叶与路人细节并跳过镜头外的交通车辆，保留碰撞、车辆操作和玩家模型；提前准备首屏和新校区材质并把贴图上传分到多帧，修复步行跨区时校车尚未定位就绘制小地图、首次加载深圳部分入口漏列的问题。
