@@ -1,5 +1,5 @@
 async () => {
- const {scene,T,DATA}=window.mapData
+ const {roots,T}=window.mapData
  const g={asset:{version:'2.0',generator:'HITWH MilkFrog / Weihai',copyright:'Campus base: zimingz2004/hitwh-campus-film; OpenStreetMap contributors; modified Copernicus DEM (2021)'},scene:0,scenes:[{name:'哈尔滨工业大学（威海）',nodes:[]}],nodes:[],meshes:[],materials:[],accessors:[],buffers:[],bufferViews:[],images:[],textures:[]}
  const push=(a,x)=>a.push(x)-1
  let offset=0,batch=[],pending=0
@@ -29,6 +29,7 @@ async () => {
    const bytes=Uint8Array.from(atob(c.toDataURL().split(',')[1]),s=>s.charCodeAt(0))
    const source=push(g.images,{bufferView:view(bytes),mimeType:'image/png'})
    const index=push(g.textures,{source})
+   c.width=c.height=1
    maps.set(t,index);return index
  }
  function material(m,tint,uv){
@@ -42,6 +43,7 @@ async () => {
  }
  function geometry(b){
    if(geos.has(b))return geos.get(b)
+   if(!b.attributes.normal)b.computeVertexNormals()
    const attributes={},prim={attributes}
    for(const [key,semantic] of Object.entries({position:'POSITION',normal:'NORMAL',uv:'TEXCOORD_0',color:'COLOR_0'})){
      const a=b.attributes[key]
@@ -68,21 +70,58 @@ async () => {
    }
    if(b.index){
      const a=b.index.array
-     prim.indices=push(g.accessors,{bufferView:view(a,34963),componentType:a.BYTES_PER_ELEMENT===2?5123:5125,count:a.length,type:'SCALAR'})
+     prim.indices=push(g.accessors,{bufferView:view(a,34963),componentType:a.BYTES_PER_ELEMENT===1?5121:a.BYTES_PER_ELEMENT===2?5123:5125,count:a.length,type:'SCALAR'})
    }
    geos.set(b,prim);return prim
  }
- scene.updateMatrixWorld(true)
+ for(const root of roots)root.updateWorldMatrix(true,true)
+ // Keep the v2.2 node layout for shared trees and ordinary meshes. Combine
+ // dense small, opaque furniture batches so desktop importers create fewer objects.
+ function combine(o) {
+   const b=o.geometry,a=b.attributes,m=o.material
+   if(!o.isInstancedMesh||o.count<64||!o.instanceColor||m.map||m.transparent||
+      !b.index||!a.normal||a.color||a.position.count>32)return null
+   const size=a.position.count,nt=b.index.count
+   const pos=new Float32Array(o.count*size*3),norm=new Float32Array(pos.length)
+   const colors=new Uint8Array(pos.length),indices=new Uint32Array(o.count*nt)
+   const local=new T.Matrix4(),n=new T.Matrix3(),v=new T.Vector3(),tint=new T.Color()
+   let count=0
+   for(let i=0;i<o.count;i++){
+     o.getMatrixAt(i,local)
+     if(local.elements[13]<-500||Math.abs(local.determinant())<1e-12)continue
+     if(local.determinant()<0)return null
+     n.getNormalMatrix(local);o.getColorAt(i,tint)
+     const start=count*size
+     for(let j=0;j<size;j++){
+       const p=(start+j)*3
+       v.fromBufferAttribute(a.position,j).applyMatrix4(local).toArray(pos,p)
+       v.fromBufferAttribute(a.normal,j).applyNormalMatrix(n).toArray(norm,p)
+       colors[p]=Math.round(clamp(tint.r)*255)
+       colors[p+1]=Math.round(clamp(tint.g)*255)
+       colors[p+2]=Math.round(clamp(tint.b)*255)
+     }
+     for(let j=0;j<nt;j++)indices[count*nt+j]=start+b.index.getX(j)
+     count++
+   }
+   if(!count)return null
+   const g2=new T.BufferGeometry()
+   g2.setAttribute('position',new T.BufferAttribute(pos.subarray(0,count*size*3),3))
+   g2.setAttribute('normal',new T.BufferAttribute(norm.subarray(0,count*size*3),3))
+   g2.setAttribute('color',new T.BufferAttribute(colors.subarray(0,count*size*3),3,true))
+   g2.setIndex(new T.BufferAttribute(indices.subarray(0,count*nt),1))
+   return g2
+ }
  const list=[]
- scene.traverseVisible(o=>{if(o.isMesh&&o.geometry.attributes.position.count&&o.geometry.index?.count!==0)list.push(o)})
+ for(const root of roots)root.traverseVisible(o=>{if(o.isMesh&&o.geometry.attributes.position.count&&o.geometry.index?.count!==0)list.push(o)})
  const layers=new Map()
  for(const o of list){
-   const b=o.geometry,m=o.material,base=geometry(b),name=o.name||m.name||'校园设施'
+   const merged=combine(o),b=merged||o.geometry,m=o.material,base=geometry(b),name=o.name||m.name||'校园设施'
    const mat=new T.Matrix4(),color=new T.Color(),meshes=new Map()
-   const layer=name.split(' / ')[0]
+   let layer=name.split(' / ')[0]
+   for(let p=o.parent;p;p=p.parent)if(p.parent===roots[0]&&p.name&&p.isGroup)layer=p.name
    if(!layers.has(layer))layers.set(layer,[])
-   for(let i=0;i<(o.isInstancedMesh?o.count:1);i++){
-     if(o.isInstancedMesh){
+   for(let i=0;i<(!merged&&o.isInstancedMesh?o.count:1);i++){
+     if(!merged&&o.isInstancedMesh){
        o.getMatrixAt(i,mat);mat.premultiply(o.matrixWorld)
        if(o.instanceColor)o.getColorAt(i,color)
      }else mat.copy(o.matrixWorld)
@@ -91,6 +130,7 @@ async () => {
      if(!meshes.has(id))meshes.set(id,push(g.meshes,{name,primitives:[{...base,material:id}]}))
      layers.get(layer).push(push(g.nodes,{mesh:meshes.get(id),matrix:mat.toArray()}))
    }
+   if(merged)geos.delete(merged)
    if(pending>=12*1024*1024)await flush()
  }
  await flush()

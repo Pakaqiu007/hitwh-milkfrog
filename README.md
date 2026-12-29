@@ -2,39 +2,39 @@
 
 哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-**[v2.9.1 · 二校区室内、飞行镜头与暖廊通行修复](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.9.1)**　二校图书馆扩展阅览区，修正飞行穿板和书架前的近距镜头。清泽楼东翼新增两层餐区与楼梯。B08 公寓主长翼增加宿舍、走道和折返梯。
+**[v2.10.0 更新说明与下载](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.10.0)**　从威海日月湖畔出发，逛哈尔滨本部和科学园，再到深圳东区走一圈空中连桥。按 `F8` 或点 **校园玩法**，可以钓鱼、带猫狗散步、驾驶机甲、试跑车或进入训练场。
 
 步行时按 `V` 召车，按 `F` 上下车。奶蛙按 `Shift+V` 骑奶家人，已骑乘时按 `V` 或 `F` 均可下来。
 
 ## 🎮 点击直接在线玩
 
-**[在 GitHub Pages 游玩 v2.9.1](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
+**[在 GitHub Pages 游玩 v2.10.0](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
 
 | 在线入口 | 直达网址 |
 | --- | --- |
-| GitHub Pages（v2.9.1 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| GitHub Pages（v2.10.0 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 | Cloudflare 旧版（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
 
-默认加载轻量资源，首次加载约 85.73 MiB（15 个高清家族角色按需加载，失败分片支持单独重试）。电脑保留键鼠操作和精细渲染，也可以在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)（首次加载约 176.64 MiB）。
+默认使用轻量资源。电脑可在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)。首次加载需要下载较多资源，网络不稳定时可使用下方离线版。
 
 ## 威海校区独立 3D 模型
 
-[下载威海校区 GLB 和定位数据（约 298 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.2.0/HITWH-Weihai-v2.2.0.zip) · [导入方法、坐标与署名](MAP.md)
+[下载威海校区 GLB 和定位数据（340.4 MiB）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/HITWH-Weihai-v2.10.0.zip) · [导入、坐标、导出与署名说明](MAP.md) · [旧版 v2.2.0](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.2.0/HITWH-Weihai-v2.2.0.zip)
 
-解压后直接导入 HITWH-Weihai.glb，无需安装游戏。模型约 1.01 GiB，包含校园、室内、道路、海岸和 241 张内嵌贴图。survey.json 附带 54 个地点轮廓、道路与碰撞参考数据。静态模型不包含游戏逻辑。
+解压后可将 `HITWH-Weihai.glb`（约 1.33 GiB）直接导入 Blender。威海静态场景含 95 个室内分组和 282 张内嵌贴图，`survey.json` 提供 54 个地点及道路等定位数据。分组数不代表完整建筑数量。此包不含玩家、任务、游戏程序或其他校区模型。
 
 ## 本地游玩与下载
 
-### 最新版（v2.9.1 · 二校区室内、飞行镜头与暖廊通行修复）
+### v2.10.0 下载
 
-- **[电脑离线版 HITWH-MilkFrog-v2.9.1.html](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/HITWH-MilkFrog-v2.9.1.html)**（约 736.8 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
-- **[Windows 性能客户端 MilkFrog-Performance-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Performance-x64.zip)**（约 669.3 MiB）　解压后双击 MilkFrog.exe，需要 WebView2。
-- **[Windows 标准客户端 MilkFrog-Windows-x64.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Windows-x64.zip)**（约 669.3 MiB）　请保留整个 Data 目录。
-- **[完整源码包 MilkFrog-Full-v2.9.1.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Full-v2.9.1.zip)**　包含构建脚本和资源。Windows 安装 Python 3.9+ 后可双击 Play.cmd。
-- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/web.zip)**（约 552.3 MiB）　将包内文件一起解压到静态网站根目录，保留手机分区资源的文件名。
-- **[轻量代码包 MilkFrog-Code-v2.9.1.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/MilkFrog-Code-v2.9.1.zip)**　省略大型模型和二进制分片，完整构建请使用 Full 包。
-- [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/latest/download/SHA256SUMS.txt) 包含上述六个文件的校验值。
+- **[电脑离线单页](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/HITWH-MilkFrog-v2.10.0.html)**（743.6 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
+- **[Windows 性能版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Performance-x64.zip)**（674.3 MiB）和 **[Windows 标准版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Windows-x64.zip)**（674.3 MiB）　解压到新目录，保留整个 `Data` 目录，双击 `MilkFrog.exe`。需要 WebView2。两版使用同一套游戏代码和资源，任选一个即可。
+- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/web.zip)**（557.4 MiB）　完整解压到静态网站根目录，保留资源子目录结构。
+- **[完整源码与资源](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Full-v2.10.0.zip)**（556.2 MiB）　解压后双击 `Play.cmd` 或运行 `python build.py --play`。复建网页版和离线单页请运行 `python replay.py`。
+- **[轻量代码包](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Code-v2.10.0.zip)**（30.5 MiB）　省略大型模型和二进制分片，重新构建游戏请使用完整源码包。
+- [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/SHA256SUMS.txt) 包含游戏、源码和威海地图共七个文件的校验值。
+- [上一版 v2.9.1](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.9.1)
 - 📄 场景与资料说明：[跨校区漫游（CAMPUSES.md）](CAMPUSES.md) · [深圳校区（SHENZHEN.md）](SHENZHEN.md)
 
 ### 历史单文件版（v1.6.0）
@@ -43,9 +43,19 @@
 
 ## ✨ 核心玩法
 
-- **🌐 免费跨网段多人联机（0 配置直连）**：点击左上角 **`🌐 联机`** 生成 4 位房间号或复制邀请链接发给群里，校园网不同网段与手机 5G 同学点开即自动进房！实时同步 3D 外观（含奶蛙、15 种奶家人、胖小丑、蜘蛛侠、奶格玛）、载具、骑奶家人、头顶聊天气泡、小地图队友位置、一键传送集合，以及拆楼/重建/大招特效同步。
-- **1:1 威海校区探索**：55 栋可进室内建筑、26,689 个可入座座位、11 栋可乘电梯、40 周年夜空无人机灯光秀。
-- **全校 711 辆载具任开**：234 辆校园汽车、学生方程式赛车、376 辆自行车、100 辆电动车 + 哈啰电单车，支持漂移氮气喷射。
+按 `F8` 或点击 **校园玩法**，用 `Esc` 返回。Windows 客户端用 `F10` 截图。
+
+| 玩法 | 可以做什么 |
+| --- | --- |
+| 湖畔垂钓 | 在湖边抛竿、收线、抄鱼上岸。 |
+| 猫狗伙伴 | 给伙伴换色，选择退出互动后继续随行或收纳。 |
+| 机甲驾驶 | 驾驶河狸 M07 或雨燕 S12，体验机甲巡检。 |
+| 跑车车库 | 试驾砾刃 S9、弦月 G6、澄湾 E2。 |
+| 潮汐训练场 | 进入独立的第一人称 PvE 场地，迎战断潮、破浪、双晶翼精英和潮汐之眼，波次间可选增幅、护盾或扩容。 |
+
+- **多人联机**　点击左上角的 **联机**，用房间号或邀请链接加入。可查看队友的小地图位置、发聊天气泡、传送集合，和朋友一起探索校园。联机需要网络连接。
+- **威海校区探索**　从南门沿主路到日月湖，进楼找座位、搭电梯，或在校庆模式下看夜空无人机灯光秀。
+- **校园交通**　可驾驶校园汽车和学生方程式赛车，也能骑自行车、电动车和共享单车。
 - **超能力与变身**：
   - 👑 **奶家鼻祖「奶祖觉醒」终极技能组**：短按 `C` 喷「奶门同化炮」把路人变成奶家人追随；长按 `C` 发动「万奶朝宗」牛奶海啸并召唤 10 只 3D 奶家军团；按 **`X`** 给全军发 3D 武器（混编特战队 / 泡沫枪 / 喷火器 / 手榴弹 / 火箭筒）；瞄楼按 **`J`** 指挥全军慢慢拆家（绝不秒塌，可随时召回）；按 **`Shift+V`** 骑奶家人，骑乘时按 `V` 或 `F` 下坐骑（奶天使/奶神可低空悬浮）；按 **`Z`** 甩出 22 米长舌吞路人/汽车再喷射轰楼；长按 `Space` 霸王蛙跳落地震地；按 `H` 全军魔性齐笑。
   - 🚨 **欢乐校园违纪通缉系统（1~5 星）与讲解石领域**：平时零星整活不会出警，只有持续大量破坏后才逐级升星由 **👮 王警卫** 追捕（支持按 `J` 或用武器/奶家军团反揍击飞）；累计满 5 星时王警卫会释放 **「🪨 讲解石领域」**，12 块巨型发光讲解石将你团团围死无法逃跑，点击「🏳 诚恳认错（保证下次还敢）」或按 `U` 重建即可解除封印。
@@ -59,6 +69,7 @@
 
 ## ⌨️ 常用按键
 
+- `F8` 校园玩法 · `Esc` 返回 · `F10` Windows 客户端截图
 - `WASD` 移动 / 驾驶 · `Shift` 加速 · `Space` 跳跃 / 漂移 / 泰山压顶
 - `1/2/4/5/6` M4A1 步枪 / RPG-7 / M67 手雷 / M2 喷火器 / 青龙偃月刀 · `3` 收起 · `U` 一键重建校园
 - `J` 挥拳 / 巨人拆楼 / 指挥奶家人慢拆 / 扔67盒饭 · `Z` 奶蛙长舌吞吐 / 胖小丑造大便 · `X` 奶蛙给全军发武器 / 抢车
@@ -66,6 +77,13 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+### v2.10.0 · 校园室内扩建、五项新玩法与威海独立地图
+
+- 在威海探索天雅苑、六公寓西厅、十一公寓圆厅和东侧楼群。哈尔滨本部补充一校区主楼侧厅、思民楼北翼、二校区部分公寓和科学园室内空间。深圳校区东区四座塔楼通过八座连桥相接。
+- 改善图书馆西窗附近的飞行碰撞、楼内镜头遮挡和部分门内重复提示，修复切换到深圳时可能出现的画面冻结。
+- 新增湖畔垂钓、猫狗伙伴、机甲驾驶、跑车车库和潮汐训练场。Windows 客户端截图键改为 `F10`，`F8` 打开校园玩法。
+- 更新威海校区静态模型与定位数据。室内格局、房间用途和部分开门位置为游戏估绘，不代表校园实测或实际开放情况。
 
 ### v2.9.1 · 二校区室内、飞行镜头与暖廊通行修复
 
