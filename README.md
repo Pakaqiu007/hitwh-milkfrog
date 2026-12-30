@@ -2,17 +2,17 @@
 
 哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-**[v2.10.0 更新说明与下载](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.10.0)**　从威海日月湖畔出发，逛哈尔滨本部和科学园，再到深圳东区走一圈空中连桥。按 `F8` 或点 **校园玩法**，可以钓鱼、带猫狗散步、驾驶机甲、试跑车或进入训练场。
+**[v2.11.0 更新说明与下载](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.11.0)**　新增 **尤里卡突袭者** 与精修版 **镇海** 双巨甲、小浣熊/史蒂夫全程手控飞入 54 米胸前驾驶舱、第一人称全景座舱、重力建筑破坏以及威海大地图海岸巨兽防卫战。按 `F8` 或点 **校园玩法** 体验全部模式，威海室外按 `Alt+B` 可随时触发防空警报。
 
 步行时按 `V` 召车，按 `F` 上下车。奶蛙按 `Shift+V` 骑奶家人，已骑乘时按 `V` 或 `F` 均可下来。
 
 ## 🎮 点击直接在线玩
 
-**[在 GitHub Pages 游玩 v2.10.0](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
+**[在 GitHub Pages 游玩 v2.11.0](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
 
 | 在线入口 | 直达网址 |
 | --- | --- |
-| GitHub Pages（v2.10.0 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| GitHub Pages（v2.11.0 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
 | Cloudflare 旧版（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
 | 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
 
@@ -26,7 +26,15 @@
 
 ## 本地游玩与下载
 
-### v2.10.0 下载
+### v2.11.0 下载（最新）
+
+- **[电脑离线单页](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/HITWH-MilkFrog-v2.11.0.html)**（756.3 MiB）　下载后用桌面 Chrome 或 Edge 直接打开，含尤里卡·破潮 / 镇海双巨甲与威海动态防卫战。
+- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/web.zip)**（567.2 MiB）　完整解压到静态网站根目录，保留资源子目录结构。
+- **[增量源码包 Sky315-Source-v2.11.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/Sky315-Source-v2.11.0.zip)**（7.6 MiB）　配合 v2.10.0 的 `web.zip` 可完整复建网页版与离线单页。
+- [操作说明（GUIDE-v2.11.0.txt）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/GUIDE-v2.11.0.txt) · [模型署名（CREDITS-v2.11.0.txt）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/CREDITS-v2.11.0.txt) · [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/SHA256SUMS.txt)
+- 第三方模型署名：**Striker Eureka Rigged** © [AngelGamer1411](https://sketchfab.com/AngelGamer1411)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），详情见 `CREDITS-v2.11.0.txt`。
+
+### v2.10.0 下载（Windows 客户端 / 威海 GLB / C43 完整源码基线）
 
 - **[电脑离线单页](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/HITWH-MilkFrog-v2.10.0.html)**（743.6 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
 - **[Windows 性能版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Performance-x64.zip)**（674.3 MiB）和 **[Windows 标准版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Windows-x64.zip)**（674.3 MiB）　解压到新目录，保留整个 `Data` 目录，双击 `MilkFrog.exe`。需要 WebView2。两版使用同一套游戏代码和资源，任选一个即可。
@@ -52,6 +60,7 @@
 | 机甲驾驶 | 驾驶河狸 M07 或雨燕 S12，体验机甲巡检。 |
 | 跑车车库 | 试驾砾刃 S9、弦月 G6、澄湾 E2。 |
 | 潮汐训练场 | 进入独立的第一人称 PvE 场地，迎战断潮、破浪、双晶翼精英和潮汐之眼，波次间可选增幅、护盾或扩容。 |
+| 威海防卫战 & 双巨甲 | `F8` 顶部任选 **尤里卡突袭者** 或 **镇海**，小浣熊/史蒂夫手控飞入 54 米胸前驾驶舱（`F` 锁门、`V` 切第一人称全景座舱），`G` 四连重拳 / `Z` 闪步 / `X` 断潮锤，威海室外 `Alt+B` 或钓鱼触发海岸巨兽登陆战。 |
 
 - **多人联机**　点击左上角的 **联机**，用房间号或邀请链接加入。可查看队友的小地图位置、发聊天气泡、传送集合，和朋友一起探索校园。联机需要网络连接。
 - **威海校区探索**　从南门沿主路到日月湖，进楼找座位、搭电梯，或在校庆模式下看夜空无人机灯光秀。
@@ -77,6 +86,13 @@
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+### v2.11.0 · 尤里卡与镇海双巨甲、手控登舱与威海动态防卫战
+
+- 新增 **尤里卡突袭者**（CC BY 4.0 署名见 Release `CREDITS-v2.11.0.txt`）与精修版 **镇海** 双巨甲，支持小浣熊/史蒂夫全程手控飞入 54 米胸前驾驶舱、地面升降平台登舱、远程空降召唤与 `V` 键第一人称全景驾驶舱。
+- 新增 `G` 四连重拳与蓄力重拳顿帧、`Z` 键 20 米地面闪步、能量槽与 `X` 键断潮锤终结技、机械重量感与局部损伤修复（`U`）。
+- 升级差异化重力建筑破坏（重拳内塌、挥剑水平切口上层倾倒、肩炮穿孔、撞楼火花）与重落地龟裂/车震、低空湖面波纹与树冠摇摆。
+- 新增威海大地图动态 PvE（日月湖钓鱼或 `Alt+B` 触发防空警报与金海滩巨兽破水登陆、三块可剥离护甲与 5.4 秒露核虚弱期、二阶段潮震，支持坦克/F-22/步兵/巨甲无缝协同及战损迫降续战）。
 
 ### v2.10.0 · 校园室内扩建、五项新玩法与威海独立地图
 
