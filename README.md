@@ -2,19 +2,18 @@
 
 哈尔滨工业大学三地四校区（威海校区、哈尔滨本部一校区、哈尔滨本部二校区、深圳校区）3D 开放世界校园漫游 & 整活沙盒单文件网页游戏。
 
-**[v2.11.0 更新说明与下载](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.11.0)**　新增 **尤里卡突袭者** 与精修版 **镇海** 双巨甲、小浣熊/史蒂夫全程手控飞入 54 米胸前驾驶舱、第一人称全景座舱、重力建筑破坏以及威海大地图海岸巨兽防卫战。按 `F8` 或点 **校园玩法** 体验全部模式，威海室外按 `Alt+B` 可随时触发防空警报。
+**[v2.12.0 · 校园通流畅版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.12.0)**　驾驶河狸和雨燕保卫威海南门，或走进图书馆、研学楼，寻找「校园密档」的隐藏线索。新版优化了轻机移动、连续射击和校区加载，补充了三地校园的室内设施与楼层。
 
-步行时按 `V` 召车，按 `F` 上下车。奶蛙按 `Shift+V` 骑奶家人，已骑乘时按 `V` 或 `F` 均可下来。
+电脑按 `F8`，手机横屏点 **菜单 → 玩法**。机甲驾驶时左键挥拳、右键挥剑，按 `V` 切换视角。
 
 ## 🎮 点击直接在线玩
 
-**[在 GitHub Pages 游玩 v2.11.0](https://pakaqiu007.github.io/hitwh-milkfrog/)**，手机请横屏。其他入口独立维护，版本可能不同。
+**[进入游戏](https://pakaqiu007.github.io/hitwh-milkfrog/)**　两个网页版均为 **v2.12.0**。如果仍显示旧菜单，请强制刷新或清除该站点的缓存。
 
 | 在线入口 | 直达网址 |
 | --- | --- |
-| GitHub Pages（v2.11.0 · 推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
-| Cloudflare 旧版（v2.3.0） | <https://hitwh-milkfrog.pages.dev/> |
-| 阿里云北京直连（HTTP，连接未加密） | <http://47.93.62.253/> |
+| GitHub Pages（推荐） | <https://pakaqiu007.github.io/hitwh-milkfrog/> |
+| Cloudflare Pages（备用） | <https://hitwh-milkfrog.pages.dev/> |
 
 默认使用轻量资源。电脑可在加载页切换到[完整高清模型](https://pakaqiu007.github.io/hitwh-milkfrog/?quality=hd)。首次加载需要下载较多资源，网络不稳定时可使用下方离线版。
 
@@ -26,15 +25,19 @@
 
 ## 本地游玩与下载
 
-### v2.11.0 下载（最新）
+### v2.12.0 下载（最新）
 
-- **[电脑离线单页](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/HITWH-MilkFrog-v2.11.0.html)**（756.3 MiB）　下载后用桌面 Chrome 或 Edge 直接打开，含尤里卡·破潮 / 镇海双巨甲与威海动态防卫战。
-- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/web.zip)**（567.2 MiB）　完整解压到静态网站根目录，保留资源子目录结构。
-- **[增量源码包 Sky315-Source-v2.11.0.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/Sky315-Source-v2.11.0.zip)**（7.6 MiB）　配合 v2.10.0 的 `web.zip` 可完整复建网页版与离线单页。
-- [操作说明（GUIDE-v2.11.0.txt）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/GUIDE-v2.11.0.txt) · [模型署名（CREDITS-v2.11.0.txt）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/CREDITS-v2.11.0.txt) · [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.11.0/SHA256SUMS.txt)
-- 第三方模型署名：**Striker Eureka Rigged** © [AngelGamer1411](https://sketchfab.com/AngelGamer1411)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），详情见 `CREDITS-v2.11.0.txt`。
+- **[电脑离线单页](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.12.0/HITWH-MilkFrog-v2.12.0.html)**（758.5 MiB）　用桌面 Chrome 或 Edge 打开即可。首次跨区时需等待地图载入。
+- **[网站部署包 web.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.12.0/web.zip)**（568.9 MiB）　完整解压到静态网站根目录，保留资源子目录结构。
+- **[可重建源码包 Sky-Flow55-source.zip](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.12.0/Sky-Flow55-source.zip)**（584.6 MiB）　含基线、资源、脚本与导览。解压后按《重建说明.txt》运行 `release.py`，无需下载旧版。
+- [操作说明（GUIDE-v2.12.0.txt）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.12.0/GUIDE-v2.12.0.txt) · [模型署名（CREDITS-v2.12.0.txt）](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.12.0/CREDITS-v2.12.0.txt) · [SHA256SUMS.txt](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.12.0/SHA256SUMS.txt)
+- 第三方模型署名：**Striker Eureka Rigged** © [AngelGamer1411](https://sketchfab.com/AngelGamer1411)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），详情见 `CREDITS-v2.12.0.txt`。
 
-### v2.10.0 下载（Windows 客户端 / 威海 GLB / C43 完整源码基线）
+### 历史版本与独立模型
+
+[上一版 v2.11.0 · 尤里卡与镇海](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/tag/v2.11.0)
+
+以下下载均为 **v2.10.0**。Windows 客户端尚未更新到 v2.12.0，体验最新玩法请使用上方网页版或离线单页。
 
 - **[电脑离线单页](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/HITWH-MilkFrog-v2.10.0.html)**（743.6 MiB）　下载后用 Chrome 或 Edge 打开，轻量和高清资源均已内置。
 - **[Windows 性能版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Performance-x64.zip)**（674.3 MiB）和 **[Windows 标准版](https://github.com/Pakaqiu007/hitwh-milkfrog/releases/download/v2.10.0/MilkFrog-Windows-x64.zip)**（674.3 MiB）　解压到新目录，保留整个 `Data` 目录，双击 `MilkFrog.exe`。需要 WebView2。两版使用同一套游戏代码和资源，任选一个即可。
@@ -51,22 +54,25 @@
 
 ## ✨ 核心玩法
 
-按 `F8` 或点击 **校园玩法**，用 `Esc` 返回。Windows 客户端用 `F10` 截图。
+按 `F8` 或点 **菜单 → 玩法**，用 `Esc` 返回。
 
 | 玩法 | 可以做什么 |
 | --- | --- |
 | 湖畔垂钓 | 在湖边抛竿、收线、抄鱼上岸。 |
 | 猫狗伙伴 | 给伙伴换色，选择退出互动后继续随行或收纳。 |
-| 机甲驾驶 | 驾驶河狸 M07 或雨燕 S12，体验机甲巡检。 |
+| 机甲驾驶 | `R` 选河狸或雨燕，`E` 召唤、靠近再登舱。河狸可冲肩，雨燕可闪身穿斩。 |
 | 跑车车库 | 试驾砾刃 S9、弦月 G6、澄湾 E2。 |
 | 潮汐训练场 | 进入独立的第一人称 PvE 场地，迎战断潮、破浪、双晶翼精英和潮汐之眼，波次间可选增幅、护盾或扩容。 |
-| 威海防卫战 & 双巨甲 | `F8` 顶部任选 **尤里卡突袭者** 或 **镇海**，小浣熊/史蒂夫手控飞入 54 米胸前驾驶舱（`F` 锁门、`V` 切第一人称全景座舱），`G` 四连重拳 / `Z` 闪步 / `X` 断潮锤，威海室外 `Alt+B` 或钓鱼触发海岸巨兽登陆战。 |
+| 威海防卫战 | 在原地图守住中继，回收电芯开盾，诱导巨兽冲锋后侧闪。轻机驾驶时用 `X` 开战或停战。 |
+| 巨型机甲 | 驾驶尤里卡或镇海，重拳拨爪后追剑破甲。按 `R` 落稳开舱，自行走到升降台后按 `F` 下行。 |
+| 校园密档 | 在威海图书馆和研学楼用紫外灯找背签、响铃引开巡逻，带着线索撤离。 |
+| 即刻交锋 | 刀战识别虚招、格挡反击，或在室内攻守和热身靶场练习射击。 |
 
 - **多人联机**　点击左上角的 **联机**，用房间号或邀请链接加入。可查看队友的小地图位置、发聊天气泡、传送集合，和朋友一起探索校园。联机需要网络连接。
 - **威海校区探索**　从南门沿主路到日月湖，进楼找座位、搭电梯，或在校庆模式下看夜空无人机灯光秀。
 - **校园交通**　可驾驶校园汽车和学生方程式赛车，也能骑自行车、电动车和共享单车。
 - **超能力与变身**：
-  - 👑 **奶家鼻祖「奶祖觉醒」终极技能组**：短按 `C` 喷「奶门同化炮」把路人变成奶家人追随；长按 `C` 发动「万奶朝宗」牛奶海啸并召唤 10 只 3D 奶家军团；按 **`X`** 给全军发 3D 武器（混编特战队 / 泡沫枪 / 喷火器 / 手榴弹 / 火箭筒）；瞄楼按 **`J`** 指挥全军慢慢拆家（绝不秒塌，可随时召回）；按 **`Shift+V`** 骑奶家人，骑乘时按 `V` 或 `F` 下坐骑（奶天使/奶神可低空悬浮）；按 **`Z`** 甩出 22 米长舌吞路人/汽车再喷射轰楼；长按 `Space` 霸王蛙跳落地震地；按 `H` 全军魔性齐笑。
+  - 👑 **奶家鼻祖「奶祖觉醒」终极技能组**：短按 `C` 喷「奶门同化炮」把路人变成奶家人追随；长按 `C` 发动「万奶朝宗」牛奶海啸并召唤 10 只 3D 奶家军团；按 **`X`** 给全军发 3D 武器（混编特战队 / 泡沫枪 / 喷火器 / 手榴弹 / 火箭筒）；瞄楼按 **`J`** 指挥全军慢慢拆家（绝不秒塌，可随时召回）；按 **`Shift+逗号`** 骑奶家人，骑乘时按 `逗号` 或 `F` 下坐骑（奶天使/奶神可低空悬浮）；按 **`Z`** 甩出 22 米长舌吞路人/汽车再喷射轰楼；长按 `Space` 霸王蛙跳落地震地；按 `H` 全军魔性齐笑。
   - 🚨 **欢乐校园违纪通缉系统（1~5 星）与讲解石领域**：平时零星整活不会出警，只有持续大量破坏后才逐级升星由 **👮 王警卫** 追捕（支持按 `J` 或用武器/奶家军团反揍击飞）；累计满 5 星时王警卫会释放 **「🪨 讲解石领域」**，12 块巨型发光讲解石将你团团围死无法逃跑，点击「🏳 诚恳认错（保证下次还敢）」或按 `U` 重建即可解除封印。
   - 🕷 **蜘蛛侠**：短按右键 / `C` 蛛丝飞拉上楼顶、长按右键 / `C` 高楼蛛丝摆荡、空中按空格翻滚飞跃。
   - 💪 **进击的奶格玛（17 骨骼高模平滑蒙皮）**：Blender 雕塑 22,476 面高模与光线追踪 AO 肌肉阴影，一键巨人化 5 米身躯，支持 **三段连招大力挥拳拆建筑（`J → J → J` 巨神双锤碎楼）**、泰山压顶震塌建筑、推土机冲刺，拆爽后按 **`U`** 一键重建校园。
@@ -78,14 +84,23 @@
 
 ## ⌨️ 常用按键
 
-- `F8` 校园玩法 · `Esc` 返回 · `F10` Windows 客户端截图
+- `F8` 打开玩法 · `Esc` 返回 · `V` 切换视角（支持切换的模式）
 - `WASD` 移动 / 驾驶 · `Shift` 加速 · `Space` 跳跃 / 漂移 / 泰山压顶
 - `1/2/4/5/6` M4A1 步枪 / RPG-7 / M67 手雷 / M2 喷火器 / 青龙偃月刀 · `3` 收起 · `U` 一键重建校园
 - `J` 挥拳 / 巨人拆楼 / 指挥奶家人慢拆 / 扔67盒饭 · `Z` 奶蛙长舌吞吐 / 胖小丑造大便 · `X` 奶蛙给全军发武器 / 抢车
-- `F` 上下车（自行车/电动车可骑进楼） · `V` 召车 · `Shift+V` 骑奶家人 · 骑乘时按 `V` 或 `F` 下坐骑 · `H` 鸣笛 / 大笑 / 6-7召唤王警卫 · `G` 智能互动（对话 / 撸猫 / 入座 / 电梯 / 影展）
+- `F` 上下车（自行车/电动车可骑进楼） · `逗号` 召车 · `Shift+逗号` 骑奶家人 · 骑乘时按 `逗号` 或 `F` 下坐骑 · `H` 鸣笛 / 大笑 / 6-7召唤王警卫 · `G` 智能互动（对话 / 撸猫 / 入座 / 电梯 / 影展）
 - `T` 校园手册 · `M` 地图传送 · `C` 角色技能（胖小丑长按扩域） · `O` 拍照模式 · `P` 流畅/精细画质
 
 ## 📝 更新日志
+
+### v2.12.0 · 校园通流畅版
+
+- 优化轻机头顶碰撞、射击检测与室外视野筛选。南门使用分时段预生成的环境反射，首次开战仍可能短暂停顿。
+- 离线单页按需载入校区。内存充足的桌面设备可在本地文件地址末尾加 `?preload` 预载其他区域。
+- 整合校园菜单、机甲拳剑操作与触控布局，加入校园密档、即刻交锋，扩展防卫战与巨甲驾驶。
+- 补充三地多栋建筑的室内、楼梯和地下活动空间，部分位置与尺度按现有资料估绘。
+
+以下历史版本的按键和下载内容以当时版本为准。
 
 ### v2.11.0 · 尤里卡与镇海双巨甲、手控登舱与威海动态防卫战
 
